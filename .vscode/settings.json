@@ -1,4 +1,5 @@
 {
+<<<<<<< HEAD
     "debug.enableStatusBarColor": false,
     "cmake.sourceDirectory": "D:/e_tasbeeh/linux",
     "DockerRun.DisableDockerrc": true,
@@ -7,4 +8,8 @@
     "Codegeex.CommitMessage.LanguagePreference": "English",
     "Codegeex.SidebarUI.LanguagePreference": "English",
     "Codegeex.RepoIndex": true
+=======
+    "DockerRun.DisableDockerrc": true,
+    "debug.enableStatusBarColor": false
+>>>>>>> 3a0b84f1862f644bf21a51b34de811fd0f592bea
 }

@@ -8,6 +8,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
+<<<<<<< HEAD
 //import 'package:e_tasbeeh/main.dart';
 
 void main() {
@@ -15,6 +16,11 @@ void main() {
     // Build our app and trigger a frame.
     // await tester.pumpWidget(const MyApp());
 
+=======
+void main() {
+  testWidgets('Counter increments smoke test', (WidgetTester tester) async {
+    // Build our app and trigger a frame.
+>>>>>>> 3a0b84f1862f644bf21a51b34de811fd0f592bea
     // Verify that our counter starts at 0.
     expect(find.text('0'), findsOneWidget);
     expect(find.text('1'), findsNothing);

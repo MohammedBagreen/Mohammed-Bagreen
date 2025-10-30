@@ -4,10 +4,17 @@ project(runner LANGUAGES CXX)
 
 # The name of the executable created for the application. Change this to change
 # the on-disk name of your application.
+<<<<<<< HEAD
 set(BINARY_NAME "e_tasbeeh")
 # The unique GTK application identifier for this application. See:
 # https://wiki.gnome.org/HowDoI/ChooseApplicationID
 set(APPLICATION_ID "com.example.e_tasbeeh")
+=======
+set(BINARY_NAME "counter_app")
+# The unique GTK application identifier for this application. See:
+# https://wiki.gnome.org/HowDoI/ChooseApplicationID
+set(APPLICATION_ID "com.example.counter_app")
+>>>>>>> 3a0b84f1862f644bf21a51b34de811fd0f592bea
 
 # Explicitly opt in to modern CMake behaviors to avoid warnings with recent
 # versions of CMake.

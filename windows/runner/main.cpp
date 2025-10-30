@@ -27,7 +27,11 @@ int APIENTRY wWinMain(_In_ HINSTANCE instance, _In_opt_ HINSTANCE prev,
   FlutterWindow window(project);
   Win32Window::Point origin(10, 10);
   Win32Window::Size size(1280, 720);
+<<<<<<< HEAD
   if (!window.Create(L"e_tasbeeh", origin, size)) {
+=======
+  if (!window.Create(L"counter_app", origin, size)) {
+>>>>>>> 3a0b84f1862f644bf21a51b34de811fd0f592bea
     return EXIT_FAILURE;
   }
   window.SetQuitOnClose(true);

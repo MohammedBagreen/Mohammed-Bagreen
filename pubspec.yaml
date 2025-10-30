@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 name: e_tasbeeh
+=======
+name: counter_app
+>>>>>>> 3a0b84f1862f644bf21a51b34de811fd0f592bea
 description: "A new Flutter project."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
@@ -36,8 +40,11 @@ dependencies:
   cupertino_icons: ^1.0.8
 
 dev_dependencies:
+<<<<<<< HEAD
 
 
+=======
+>>>>>>> 3a0b84f1862f644bf21a51b34de811fd0f592bea
   flutter_test:
     sdk: flutter
 
@@ -48,6 +55,7 @@ dev_dependencies:
   # rules and activating additional ones.
   flutter_lints: ^5.0.0
 
+<<<<<<< HEAD
   flutter_launcher_icons: ^0.13.1
 
 flutter_icons:
@@ -60,16 +68,26 @@ flutter:
   assets:
     - assets/icon.png
 
+=======
+>>>>>>> 3a0b84f1862f644bf21a51b34de811fd0f592bea
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
 
 # The following section is specific to Flutter packages.
+<<<<<<< HEAD
 
+=======
+flutter:
+>>>>>>> 3a0b84f1862f644bf21a51b34de811fd0f592bea
 
   # The following line ensures that the Material Icons font is
   # included with your application, so that you can use the icons in
   # the material Icons class.
+<<<<<<< HEAD
  
+=======
+  uses-material-design: true
+>>>>>>> 3a0b84f1862f644bf21a51b34de811fd0f592bea
 
   # To add assets to your application, add an assets section, like this:
   # assets:

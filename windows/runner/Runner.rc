@@ -90,12 +90,21 @@ BEGIN
         BLOCK "040904e4"
         BEGIN
             VALUE "CompanyName", "com.example" "\0"
+<<<<<<< HEAD
             VALUE "FileDescription", "e_tasbeeh" "\0"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
             VALUE "InternalName", "e_tasbeeh" "\0"
             VALUE "LegalCopyright", "Copyright (C) 2025 com.example. All rights reserved." "\0"
             VALUE "OriginalFilename", "e_tasbeeh.exe" "\0"
             VALUE "ProductName", "e_tasbeeh" "\0"
+=======
+            VALUE "FileDescription", "counter_app" "\0"
+            VALUE "FileVersion", VERSION_AS_STRING "\0"
+            VALUE "InternalName", "counter_app" "\0"
+            VALUE "LegalCopyright", "Copyright (C) 2025 com.example. All rights reserved." "\0"
+            VALUE "OriginalFilename", "counter_app.exe" "\0"
+            VALUE "ProductName", "counter_app" "\0"
+>>>>>>> 3a0b84f1862f644bf21a51b34de811fd0f592bea
             VALUE "ProductVersion", VERSION_AS_STRING "\0"
         END
     END

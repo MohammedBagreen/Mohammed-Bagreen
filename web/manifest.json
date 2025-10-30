@@ -1,6 +1,11 @@
 {
+<<<<<<< HEAD
     "name": "e_tasbeeh",
     "short_name": "e_tasbeeh",
+=======
+    "name": "counter_app",
+    "short_name": "counter_app",
+>>>>>>> 3a0b84f1862f644bf21a51b34de811fd0f592bea
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
