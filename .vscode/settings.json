@@ -1,0 +1,10 @@
+{
+    "debug.enableStatusBarColor": false,
+    "cmake.sourceDirectory": "D:/e_tasbeeh/linux",
+    "DockerRun.DisableDockerrc": true,
+    "Codegeex.Chat.LanguagePreference": "English",
+    "Codegeex.Comment.LanguagePreference": "English",
+    "Codegeex.CommitMessage.LanguagePreference": "English",
+    "Codegeex.SidebarUI.LanguagePreference": "English",
+    "Codegeex.RepoIndex": true
+}
